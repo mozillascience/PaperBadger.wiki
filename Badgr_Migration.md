@@ -16,5 +16,12 @@ More stuff here. _WIP_
 ## Running your own badger-server
 Install, Admin, Development tricks. _WIP_
 
+### Installation
+The installation instructions for badgr-server are not very complete. You can try and install it manually on your machine by following their [readme](https://github.com/concentricsky/badgr-server).
+
+If you use Docker, the [local-badgr-server](https://github.com/josmas/local-badgr-server) project provides a Dockerfile and instructions on how to build an image and use it, based on Ubuntu 14.04.
+
+It should be easy to create a bash script for linux/mac based systems (pull requests welcome, and help much appreciated) from the instructions in that [Dockerfile](https://github.com/josmas/local-badgr-server/blob/master/Dockerfile), probably making use of _virtualenv_ (as explained in the current script) if the server will be installed with other software.
+
 ## API modules
 Developing nodejs modules to wrap the badgr APIs. It may be just one module, or may be useful to split functionality in something like badgr-auth, badgr-issuer, badgr-earner, maybe some baking functionality as a module too (TBD). _WIP_
